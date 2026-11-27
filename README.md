@@ -221,7 +221,7 @@ class_labels = {
 ### 12. Read the Image and Create Blob
 
 ```python
-image = cv2.imread('nniki.jpeg')
+image = cv2.imread('n.jpeg')
 
 (h, w) = image.shape[:2]
 
@@ -291,7 +291,7 @@ plt.show()
 
 **OUTPUT:**
 
-<img width="443" height="538" alt="image" src="https://github.com/user-attachments/assets/94a742c0-2ce5-4b78-84c1-e6d56a5eda5d" />
+<img width="671" height="430" alt="image" src="https://github.com/user-attachments/assets/2cc5be10-3e0f-4499-bd97-ba5beeebb275" />
 
 ## Result
 
